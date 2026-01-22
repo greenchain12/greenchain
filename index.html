@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenChain | Crypto Donations</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background: #f4f8f6;
+      color: #2c3e50;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .section-title h2 {
+      font-size: 32px;
+      color: #27ae60;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      color: #2ecc71;
+    }
+    .donation-box {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 700px;
+      margin: auto;
+    }
+    .donation-box p {
+      margin-bottom: 15px;
+    }
+    .wallet {
+      background: #f1f1f1;
+      padding: 12px;
+      border-radius: 6px;
+      font-family: monospace;
+      word-break: break-all;
+    }
+    footer {
+      background: linear-gradient(120deg, #145a32, #0b3d2e);
+      color: #fff;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    /* THEME ADDITIONS */
+    .theme-badge {
+      display: inline-block;
+      background: #2ecc71;
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-top: 15px;
+    }
+
+    .donation-box {
+      border-left: 6px solid #2ecc71;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 25px 15px;
+    }
+    footer p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 32px;
+      }
+      header p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>GreenChain</h1>
+    <p>Together we can protect forests, wildlife, oceans, and our planet. Support environmental protection through secure crypto donations.</p>
+  </header>
+
+  <section>
+    <div class="section-title">
+      <h2>Our Mission</h2>
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="Forest" style="max-width:100%; border-radius:12px; margin-top:20px;">
+    </div>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      GreenChain is a non-profit initiative focused on protecting the environment, reducing pollution, supporting wildlife conservation, and promoting sustainable living through blockchain-powered transparency. Your crypto donations help us fund tree plantation drives, clean water projects, and awareness campaigns worldwide.
+    </p>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>What We Do</h2>
+    </div>
+    <div class="cards">
+      <style>
+        .card {
+          background-image: linear-gradient(180deg, #ffffff, #f0fff6);
+        }
+      </style>
+      <div class="card">
+        <h3>🌱 Tree Plantation</h3>
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=80" style="width:100%; border-radius:8px; margin-bottom:10px;" alt="Trees">
+        <p>We plant trees in deforested areas to restore ecosystems and fight climate change.</p>
+      </div>
+      <div class="card">
+        <h3>🐾 Wildlife Protection</h3>
+        <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=600&q=80" style="width:100%; border-radius:8px; margin-bottom:10px;" alt="Wildlife">
+        <p>Supporting initiatives that protect endangered species and their natural habitats.</p>
+      </div>
+      <div class="card">
+        <h3>🌊 Clean Water & Oceans</h3>
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" style="width:100%; border-radius:8px; margin-bottom:10px;" alt="Ocean">
+        <p>Reducing plastic pollution and ensuring access to clean water for communities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Donate with Cryptocurrency</h2>
+    </div>
+    <div class="donation-box">
+      <p>Your anonymous and transparent crypto donations help us take fast action for the planet.</p>
+      <p><strong>Bitcoin (BTC):</strong></p>
+      <div class="wallet" id="btcAddress">bc1pgh9xtm65094s4gjpey0sk8dla7lukggne4nr76grvk6ppg0h57mqqhn0as</div>
+      <div style="text-align:center; margin-top:20px;">
+        <canvas id="btcQR" style="background:#fff; padding:12px; border-radius:12px; box-shadow:0 6px 15px rgba(0,0,0,0.15);"></canvas>
+        <p style="font-size:13px; margin-top:10px; color:#555;">Scan to donate Bitcoin</p>
+      </div>
+
+      <p><strong>Ethereum (ETH):</strong></p>
+      <div class="wallet">YOUR_ETHEREUM_WALLET_ADDRESS</div>
+
+      <p><strong>USDT / Other Crypto:</strong></p>
+      <div class="wallet">YOUR_USDT_OR_OTHER_WALLET_ADDRESS</div>
+
+      <p style="margin-top:20px; font-size:14px; color:#555;">* Please double-check the wallet address and network before sending.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Save Nature</p>
+    <p>Protect Earth • Protect Life</p>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+<script>
+  const btcAddress = document.getElementById("btcAddress").innerText.trim();
+  QRCode.toCanvas(document.getElementById("btcQR"), btcAddress, {
+    width: 200,
+    margin: 2,
+    color: {
+      dark: '#145a32',
+      light: '#ffffff'
+    }
+  });
+</script>
+</body>
+</html>
